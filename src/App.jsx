@@ -1,11 +1,15 @@
 import { FlipcardInteractive } from "../components/Flipcard";
 import { LoveLetter } from "../components/Letter";
+import { FloatingPlayer } from "../components/MusicPlayer";
 import { reasons } from "../lib/reasons";
 
 export default function App() {
   return (
     <div className="h-screen w-full snap-y snap-mandatory overflow-y-scroll bg-slate-900 text-white scroll-smooth">
       
+      {/* Background Music Player */}
+      <FloatingPlayer />
+
       {/* Cinematic Intro Section */}
       <section className="snap-start h-screen w-full flex flex-col items-center justify-center bg-[url('/photos/intro-bg.jpg')] bg-cover bg-center bg-no-repeat relative">
         {/* Dark overlay to make text readable */}
