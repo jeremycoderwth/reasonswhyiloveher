@@ -1,4 +1,5 @@
 import { FlipcardInteractive } from "../components/Flipcard";
+import { LoveLetter } from "../components/Letter";
 import { reasons } from "../lib/reasons";
 
 export default function App() {
@@ -33,8 +34,14 @@ export default function App() {
             <FlipcardInteractive key={reason.id} data={reason} />
           ))}
         </div>
+
+        <div className="mt-10 px-5">
+          <span className="text-rose-600 font-medium">And that's my 100 reasons why I love you...</span>
+        </div>
       </section>
       
+      {/* Love Letter for Bubby */}
+      <LoveLetter />
     </div>
   );
 }
